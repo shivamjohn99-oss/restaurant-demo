@@ -1,0 +1,2 @@
+// Photographs used on the site. Each one is credited on credits.html, as its licence requires.
+window.PHOTOS = {"galouti": true, "seekh": true, "chickentikka": true, "tandoori": true, "kathi": true, "paneertikka": true, "qorma": true, "nihari": true, "roganjosh": true, "butterchicken": true, "shahipaneer": true, "dal": true, "muttonbiryani": true, "chickenbiryani": true, "pulao": true, "raita": true, "sheermal": true, "rumali": true, "naan": true, "paratha": true, "phirni": true, "zarda": true, "kulfi": true, "lassi": true, "hero": true, "band": true};
